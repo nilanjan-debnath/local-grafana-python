@@ -1,0 +1,12 @@
+[project]
+name = "local-grafana"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "aiohttp>=3.13.5",
+    "opentelemetry-distro>=0.63b1",
+    "opentelemetry-exporter-otlp>=1.42.1",
+    "opentelemetry-instrumentation-system-metrics>=0.63b1",
+]
